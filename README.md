@@ -86,7 +86,7 @@ python3 scripts/build_teklif.py              # fiyat teklifi
 - `06_mekanizma_3d.dwg`: 38 adet 3DSOLID; `MEK-SABIT` (taban), `MEK-LINK` (linkler), `MEK-PIM` (pimler). Kapalı ve açık mekanizma yan yana; `ORBIT` ve `Visual Styles → Conceptual` ile inceleyin.
 - `07_tum_modeller_3d.dwg`: **77 adet 3DSOLID**; K-01, Ç-01 kapalı, T-01, U-01 üst sırada, Ç-01 açık (2000×1500 yatak) alt sırada. Tüm yastıklar aynı loft/kabuk/sünger hattıyla üretildi. Ölçüler `scripts/furniture_models.py` içinden gelir; bir ölçü değişince 3D + BOM/CNC + metraj birlikte güncellenir.
 - `08_yeni_modeller_3d.dwg`: **43 adet 3DSOLID**; B-01 berjer, P-01 puf ve L-01 L köşe koltuk (şezlong + 3 oturma + 3 sırt yastığı). Aynı kumaş kabuğu/sünger hattı; sol üstte model açıklama bloğu.
-- `09_yeni_modeller_katalog.dwg`: A1 1/10; B-01 plan/ön/yan, P-01 plan/ön/yan, L-01 plan/ön/yan + model veri tablosu. `cadkit` yazı stili **Standard/txt** kullanır; Arial/ARCH Mac'te kutu olarak çiziliyordu.
+- `09_yeni_modeller_katalog.dwg`: A1 1/10; B-01 plan/ön/yan, P-01 plan/ön/yan, L-01 plan/ön/yan + model veri tablosu. `cadkit` yazı stili **ARIAL (Arial TrueType)** kullanır; Standard/txt Türkçe karakterleri `?` yapıyordu.
 - CNC listesi 18 mm kayın kontrplak varsayımıyla hazırlanmıştır; gerçek kesim payları, damar yönü ve tedarikçi ölçüleri teyit edilmelidir.
 - AutoCAD'de **mekanizma animasyonu** yoktur; hareket kapalı/açık konumlar ve yörünge yayı ile modellendi.
 

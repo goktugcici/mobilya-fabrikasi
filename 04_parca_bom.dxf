@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461385.596377315
+2461386.0809143516
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461385.596377315
+2461386.0809143516
   9
 $TDUUPDATE
  40
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{E63A276D-6660-49B9-87C7-321823A2A6DD}
+{F75BFCDA-3B74-4820-A883-82EE8EF52731}
   9
 $VERSIONGUID
   2
-{A8DE0652-965F-4AC0-AB66-62A3D1FDD2B3}
+{3CD395AA-9915-450B-913D-07F7D529840C}
   9
 $EXTNAMES
 290
@@ -3617,7 +3617,7 @@ AcDbSymbolTableRecord
 100
 AcDbTextStyleTableRecord
   2
-ARCH
+ARIAL
  70
 0
  40
@@ -3631,7 +3631,7 @@ ARCH
  42
 2.5
   3
-Arial.ttf
+Arial
   4
 
   0
@@ -10291,7 +10291,7 @@ AcDbText
   1
 7
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -10347,7 +10347,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -10403,7 +10403,7 @@ AcDbText
   1
 2
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -10459,7 +10459,7 @@ AcDbText
   1
 3
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -10515,7 +10515,7 @@ AcDbText
   1
 4
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -10571,7 +10571,7 @@ AcDbText
   1
 5
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -10627,7 +10627,7 @@ AcDbText
   1
 6
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -10663,7 +10663,7 @@ AcDbText
   1
 K-01  •  3'LÜ KOLTUK
   7
-ARCH
+ARIAL
  11
 200.0
  21
@@ -10697,7 +10697,7 @@ AcDbText
   1
 PARÇA KIRILIMI  ve  CNC KESİM LİSTESİ  •  1/10
   7
-ARCH
+ARIAL
  11
 200.0
  21
@@ -10757,7 +10757,7 @@ AcDbText
   1
 2200 × 900 × 850   |   Oturma 420   |   Kol 620   |   Ayak 100
   7
-ARCH
+ARIAL
  11
 200.0
  21
@@ -10791,7 +10791,7 @@ AcDbText
   1
 3D katı model: 03_koltuk_3d.dwg
   7
-ARCH
+ARIAL
  11
 200.0
  21
@@ -10825,7 +10825,7 @@ AcDbText
   1
 Karkas gri • döşeme kırmızı • sünger sarı • ayak kahve
   7
-ARCH
+ARIAL
  11
 200.0
  21
@@ -10859,7 +10859,7 @@ AcDbText
   1
 Ölçüler mm; CNC kesim ve metrajlar ön üretim içindir.
   7
-ARCH
+ARIAL
  11
 200.0
  21
@@ -10927,7 +10927,7 @@ AcDbText
   1
 PARÇA LİSTESİ
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -10985,7 +10985,7 @@ AcDbText
   1
 NO
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -11019,7 +11019,7 @@ AcDbText
   1
 PARÇA
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -11053,7 +11053,7 @@ AcDbText
   1
 ÖLÇÜ (mm)
   7
-ARCH
+ARIAL
  11
 3980.0
  21
@@ -11087,7 +11087,7 @@ AcDbText
   1
 MALZEME
   7
-ARCH
+ARIAL
  11
 4780.0
  21
@@ -11121,7 +11121,7 @@ AcDbText
   1
 ADET
   7
-ARCH
+ARIAL
  11
 5650.0
  21
@@ -11155,7 +11155,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -11189,7 +11189,7 @@ AcDbText
   1
 Taban karkası
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -11223,7 +11223,7 @@ AcDbText
   1
 2200 × 900 × 170
   7
-ARCH
+ARIAL
  11
 3980.0
  21
@@ -11257,7 +11257,7 @@ AcDbText
   1
 Kayın kontrplak 18 mm
   7
-ARCH
+ARIAL
  11
 4780.0
  21
@@ -11291,7 +11291,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  11
 5650.0
  21
@@ -11349,7 +11349,7 @@ AcDbText
   1
 2
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -11383,7 +11383,7 @@ AcDbText
   1
 Sırt paneli
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -11417,7 +11417,7 @@ AcDbText
   1
 2200 × 200 × 580
   7
-ARCH
+ARIAL
  11
 3980.0
  21
@@ -11451,7 +11451,7 @@ AcDbText
   1
 Kontrplak + döşeme
   7
-ARCH
+ARIAL
  11
 4780.0
  21
@@ -11485,7 +11485,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  11
 5650.0
  21
@@ -11543,7 +11543,7 @@ AcDbText
   1
 3
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -11577,7 +11577,7 @@ AcDbText
   1
 Sol kol
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -11611,7 +11611,7 @@ AcDbText
   1
 180 × 900 × 350
   7
-ARCH
+ARIAL
  11
 3980.0
  21
@@ -11645,7 +11645,7 @@ AcDbText
   1
 Kontrplak + sünger + kumaş
   7
-ARCH
+ARIAL
  11
 4780.0
  21
@@ -11679,7 +11679,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  11
 5650.0
  21
@@ -11737,7 +11737,7 @@ AcDbText
   1
 4
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -11771,7 +11771,7 @@ AcDbText
   1
 Sağ kol
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -11805,7 +11805,7 @@ AcDbText
   1
 180 × 900 × 350
   7
-ARCH
+ARIAL
  11
 3980.0
  21
@@ -11839,7 +11839,7 @@ AcDbText
   1
 Kontrplak + sünger + kumaş
   7
-ARCH
+ARIAL
  11
 4780.0
  21
@@ -11873,7 +11873,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  11
 5650.0
  21
@@ -11931,7 +11931,7 @@ AcDbText
   1
 5
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -11965,7 +11965,7 @@ AcDbText
   1
 Oturma süngeri
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -11999,7 +11999,7 @@ AcDbText
   1
 613 × 660 × 150
   7
-ARCH
+ARIAL
  11
 3980.0
  21
@@ -12033,7 +12033,7 @@ AcDbText
   1
 35D sünger + kumaş
   7
-ARCH
+ARIAL
  11
 4780.0
  21
@@ -12067,7 +12067,7 @@ AcDbText
   1
 3
   7
-ARCH
+ARIAL
  11
 5650.0
  21
@@ -12125,7 +12125,7 @@ AcDbText
   1
 6
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -12159,7 +12159,7 @@ AcDbText
   1
 Sırt yastığı
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -12193,7 +12193,7 @@ AcDbText
   1
 613 × 160 × 330
   7
-ARCH
+ARIAL
  11
 3980.0
  21
@@ -12227,7 +12227,7 @@ AcDbText
   1
 28D sünger + kumaş
   7
-ARCH
+ARIAL
  11
 4780.0
  21
@@ -12261,7 +12261,7 @@ AcDbText
   1
 3
   7
-ARCH
+ARIAL
  11
 5650.0
  21
@@ -12319,7 +12319,7 @@ AcDbText
   1
 7
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -12353,7 +12353,7 @@ AcDbText
   1
 Ayak
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -12387,7 +12387,7 @@ AcDbText
   1
 80 × 80 × 100
   7
-ARCH
+ARIAL
  11
 3980.0
  21
@@ -12421,7 +12421,7 @@ AcDbText
   1
 Masif ahşap
   7
-ARCH
+ARIAL
  11
 4780.0
  21
@@ -12455,7 +12455,7 @@ AcDbText
   1
 4
   7
-ARCH
+ARIAL
  11
 5650.0
  21
@@ -12513,7 +12513,7 @@ AcDbText
   1
 8
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -12547,7 +12547,7 @@ AcDbText
   1
 Sarf
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -12581,7 +12581,7 @@ AcDbText
   1
 Kuşak / astar / fermuar
   7
-ARCH
+ARIAL
  11
 3980.0
  21
@@ -12615,7 +12615,7 @@ AcDbText
   1
 Nonwoven, lastik, fermuar
   7
-ARCH
+ARIAL
  11
 4780.0
  21
@@ -12649,7 +12649,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  11
 5650.0
  21
@@ -12741,7 +12741,7 @@ AcDbText
   1
 CNC KESİM LİSTESİ  •  18 mm kontrplak
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -12799,7 +12799,7 @@ AcDbText
   1
 NO
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -12833,7 +12833,7 @@ AcDbText
   1
 PARÇA
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -12867,7 +12867,7 @@ AcDbText
   1
 ÖLÇÜ (mm)
   7
-ARCH
+ARIAL
  11
 4380.0
  21
@@ -12901,7 +12901,7 @@ AcDbText
   1
 ADET
   7
-ARCH
+ARIAL
  11
 5450.0
  21
@@ -12935,7 +12935,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -12969,7 +12969,7 @@ AcDbText
   1
 Taban kontrplak
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -13003,7 +13003,7 @@ AcDbText
   1
 2200 × 900
   7
-ARCH
+ARIAL
  11
 4380.0
  21
@@ -13037,7 +13037,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  11
 5450.0
  21
@@ -13095,7 +13095,7 @@ AcDbText
   1
 2
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -13129,7 +13129,7 @@ AcDbText
   1
 Sırt kontrplak
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -13163,7 +13163,7 @@ AcDbText
   1
 2200 × 580
   7
-ARCH
+ARIAL
  11
 4380.0
  21
@@ -13197,7 +13197,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  11
 5450.0
  21
@@ -13255,7 +13255,7 @@ AcDbText
   1
 3
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -13289,7 +13289,7 @@ AcDbText
   1
 Kol yan profili
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -13323,7 +13323,7 @@ AcDbText
   1
 900 × 350
   7
-ARCH
+ARIAL
  11
 4380.0
  21
@@ -13357,7 +13357,7 @@ AcDbText
   1
 2
   7
-ARCH
+ARIAL
  11
 5450.0
  21
@@ -13415,7 +13415,7 @@ AcDbText
   1
 4
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -13449,7 +13449,7 @@ AcDbText
   1
 Kol ön/arka profili
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -13483,7 +13483,7 @@ AcDbText
   1
 180 × 350
   7
-ARCH
+ARIAL
  11
 4380.0
  21
@@ -13517,7 +13517,7 @@ AcDbText
   1
 4
   7
-ARCH
+ARIAL
  11
 5450.0
  21
@@ -13575,7 +13575,7 @@ AcDbText
   1
 5
   7
-ARCH
+ARIAL
  11
 3130.0
  21
@@ -13609,7 +13609,7 @@ AcDbText
   1
 Kuşak yatağı
   7
-ARCH
+ARIAL
  11
 3230.0
  21
@@ -13643,7 +13643,7 @@ AcDbText
   1
 2200 × 80
   7
-ARCH
+ARIAL
  11
 4380.0
  21
@@ -13677,7 +13677,7 @@ AcDbText
   1
 2
   7
-ARCH
+ARIAL
  11
 5450.0
  21
@@ -13847,7 +13847,7 @@ AcDbText
   1
 LOGO
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -13883,7 +13883,7 @@ AcDbText
   1
 PROJE OFİSİ
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -13919,7 +13919,7 @@ AcDbText
   1
 MİMARİ PROJE
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -13955,7 +13955,7 @@ AcDbText
   1
 MOBİLYA FABRİKASI
   7
-ARCH
+ARIAL
  11
 4410.0
  21
@@ -13989,7 +13989,7 @@ AcDbText
   1
 K-01 PARÇA / CNC LİSTESİ
   7
-ARCH
+ARIAL
  11
 4410.0
  21
@@ -14023,7 +14023,7 @@ AcDbText
   1
 PARÇA KIRILIMI ve CNC
   7
-ARCH
+ARIAL
  11
 4410.0
  21
@@ -14057,7 +14057,7 @@ AcDbText
   1
 PAFTA NO
   7
-ARCH
+ARIAL
  11
 5180.0
  21
@@ -14091,7 +14091,7 @@ AcDbText
   1
 M-03
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -14151,7 +14151,7 @@ AcDbText
   1
 ÖLÇEK
   7
-ARCH
+ARIAL
  11
 5180.0
  21
@@ -14185,7 +14185,7 @@ AcDbText
   1
 1/10
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -14245,7 +14245,7 @@ AcDbText
   1
 TARİH
   7
-ARCH
+ARIAL
  11
 5180.0
  21
@@ -14279,7 +14279,7 @@ AcDbText
   1
 10.12.2026
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -14339,7 +14339,7 @@ AcDbText
   1
 ÇİZEN
   7
-ARCH
+ARIAL
  11
 5180.0
  21
@@ -14373,7 +14373,7 @@ AcDbText
   1
 —
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -14433,7 +14433,7 @@ AcDbText
   1
 KONTROL
   7
-ARCH
+ARIAL
  11
 5180.0
  21
@@ -14467,7 +14467,7 @@ AcDbText
   1
 —
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -14527,7 +14527,7 @@ AcDbText
   1
 ÇİZİM NO
   7
-ARCH
+ARIAL
  11
 5180.0
  21
@@ -14561,7 +14561,7 @@ AcDbText
   1
 MOB-K01-BOM
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -14621,7 +14621,7 @@ AcDbText
   1
 Ön üretim şablonu — CNC ve metraj teyide tabidir.
   7
-ARCH
+ARIAL
  11
 4400.0
  21
@@ -15735,7 +15735,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-10T11:18:47.231963+00:00
+1.4.2 @ 2026-12-10T22:56:31.675253+00:00
   0
 VISUALSTYLE
   5
@@ -22297,7 +22297,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-10T11:18:47.258408+00:00
+1.4.2 @ 2026-12-10T22:56:31.681525+00:00
   0
 ENDSEC
   0

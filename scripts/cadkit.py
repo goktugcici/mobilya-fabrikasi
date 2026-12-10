@@ -165,9 +165,9 @@ class Sheet:
         self.msp = self.doc.modelspace()
 
         try:
-            self.doc.styles.add("ARCH", font="Arial.ttf")
+            self.doc.styles.add("ARIAL", font="Arial")
         except TypeError:
-            self.doc.styles.add("ARCH", dxfattribs={"font": "Arial.ttf"})
+            self.doc.styles.add("ARIAL", dxfattribs={"font": "Arial"})
         except Exception:
             pass
 
@@ -252,7 +252,8 @@ class Sheet:
 
     def text(self, s, x, y, h, layer="YAZI", align="mc", rot=0, color=None):
         t = self.msp.add_text(s, height=h,
-                              dxfattribs={"layer": layer, "rotation": rot})
+                              dxfattribs={"layer": layer, "style": "ARIAL",
+                                          "rotation": rot})
         if color is not None:
             t.dxf.color = color
         t.set_placement((x, y), align=ALIGN[align])
@@ -261,7 +262,8 @@ class Sheet:
     def mtext(self, s, x, y, h, width, layer="YAZI", color=None):
         e = self.msp.add_mtext(s, dxfattribs={"layer": layer,
                                              "char_height": h,
-                                             "width": width})
+                                             "width": width,
+                                             "style": "ARIAL"})
         e.set_location((x, y))
         if color is not None:
             e.dxf.color = color

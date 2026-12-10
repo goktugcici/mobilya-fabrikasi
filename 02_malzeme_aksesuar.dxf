@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461385.5803587963
+2461386.0809143516
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461385.5803587963
+2461386.0809143516
   9
 $TDUUPDATE
  40
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{577C6D1D-71A7-45ED-BFDB-A084D26F1CA3}
+{42170146-5D23-49BB-AF8E-BB160DC927F3}
   9
 $VERSIONGUID
   2
-{85E2A8B4-E112-4B1F-B0A9-FC2D2638ACC7}
+{844CDBF7-1EB3-4B7D-AF7D-2D14DE225C9F}
   9
 $EXTNAMES
 290
@@ -1327,9 +1327,9 @@ ISM
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1343,9 +1343,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -3521,7 +3521,7 @@ AcDbSymbolTableRecord
 100
 AcDbTextStyleTableRecord
   2
-ARCH
+ARIAL
  70
 0
  40
@@ -3535,7 +3535,7 @@ ARCH
  42
 2.5
   3
-Arial.ttf
+Arial
   4
 
   0
@@ -5807,7 +5807,7 @@ AcDbText
   1
 MOBİLYA FABRİKASI
   7
-ARCH
+ARIAL
  11
 200.0
  21
@@ -5841,7 +5841,7 @@ AcDbText
   1
 MALZEME ve AKSESUAR KÜTÜPHANESİ  •  1/10  •  ÜRETİM REFERANSI
   7
-ARCH
+ARIAL
  11
 200.0
  21
@@ -5901,7 +5901,7 @@ AcDbText
   1
 Kodlar koltuk kataloğundaki A–F etiketleriyle eşleşir.
   7
-ARCH
+ARIAL
  11
 4300.0
  21
@@ -5935,7 +5935,7 @@ AcDbText
   1
 Metrajlar modele göre değişir; sünger yoğunluğu oturma/sırt için ayrı seçilir.
   7
-ARCH
+ARIAL
  11
 4300.0
  21
@@ -6003,7 +6003,7 @@ AcDbText
   1
 M-01
   7
-ARCH
+ARIAL
  11
 335.0
  21
@@ -6037,7 +6037,7 @@ AcDbText
   1
 KUMAŞ
   7
-ARCH
+ARIAL
  11
 450.0
  21
@@ -6071,7 +6071,7 @@ AcDbText
   1
 Polyester %100 • 320 g/m²
   7
-ARCH
+ARIAL
  11
 335.0
  21
@@ -6907,7 +6907,7 @@ AcDbText
   1
 M-02
   7
-ARCH
+ARIAL
  11
 2310.0
  21
@@ -6941,7 +6941,7 @@ AcDbText
   1
 DERİ
   7
-ARCH
+ARIAL
  11
 2425.0
  21
@@ -6975,7 +6975,7 @@ AcDbText
   1
 Suni deri • 1,2 mm
   7
-ARCH
+ARIAL
  11
 2310.0
  21
@@ -10411,7 +10411,7 @@ AcDbText
   1
 M-03
   7
-ARCH
+ARIAL
  11
 4285.0
  21
@@ -10445,7 +10445,7 @@ AcDbText
   1
 SÜNGER 28D
   7
-ARCH
+ARIAL
  11
 4400.0
  21
@@ -10479,7 +10479,7 @@ AcDbText
   1
 Yumuşak • 28 kg/m³
   7
-ARCH
+ARIAL
  11
 4285.0
  21
@@ -11307,7 +11307,7 @@ AcDbText
   1
 M-04
   7
-ARCH
+ARIAL
  11
 6260.0
  21
@@ -11341,7 +11341,7 @@ AcDbText
   1
 SÜNGER 35D
   7
-ARCH
+ARIAL
  11
 6375.0
  21
@@ -11375,7 +11375,7 @@ AcDbText
   1
 Oturma • 35 kg/m³
   7
-ARCH
+ARIAL
  11
 6260.0
  21
@@ -13043,7 +13043,7 @@ AcDbText
   1
 M-05
   7
-ARCH
+ARIAL
  11
 335.0
  21
@@ -13077,7 +13077,7 @@ AcDbText
   1
 KONT PLAK
   7
-ARCH
+ARIAL
  11
 450.0
  21
@@ -13111,7 +13111,7 @@ AcDbText
   1
 Kayın • 18 mm
   7
-ARCH
+ARIAL
  11
 335.0
  21
@@ -15723,7 +15723,7 @@ AcDbText
   1
 M-06
   7
-ARCH
+ARIAL
  11
 2310.0
  21
@@ -15757,7 +15757,7 @@ AcDbText
   1
 MDF
   7
-ARCH
+ARIAL
  11
 2425.0
  21
@@ -15791,7 +15791,7 @@ AcDbText
   1
 Standart • 18 mm
   7
-ARCH
+ARIAL
  11
 2310.0
  21
@@ -16195,7 +16195,7 @@ AcDbText
   1
 M-07
   7
-ARCH
+ARIAL
  11
 4285.0
  21
@@ -16229,7 +16229,7 @@ AcDbText
   1
 METAL
   7
-ARCH
+ARIAL
  11
 4400.0
  21
@@ -16263,7 +16263,7 @@ AcDbText
   1
 Profil / sac • 2 mm
   7
-ARCH
+ARIAL
  11
 4285.0
  21
@@ -17315,7 +17315,7 @@ AcDbText
   1
 M-08
   7
-ARCH
+ARIAL
  11
 6260.0
  21
@@ -17349,7 +17349,7 @@ AcDbText
   1
 NONWOVEN
   7
-ARCH
+ARIAL
  11
 6375.0
  21
@@ -17383,7 +17383,7 @@ AcDbText
   1
 80 g/m² • astar
   7
-ARCH
+ARIAL
  11
 6260.0
  21
@@ -21651,7 +21651,7 @@ AcDbText
   1
 A-01
   7
-ARCH
+ARIAL
  11
 335.0
  21
@@ -21685,7 +21685,7 @@ AcDbText
   1
 AHŞAP AYAK
   7
-ARCH
+ARIAL
  11
 450.0
  21
@@ -21719,7 +21719,7 @@ AcDbText
   1
 Masif • 80×80×100
   7
-ARCH
+ARIAL
  11
 335.0
  21
@@ -21993,7 +21993,7 @@ AcDbText
   1
 80
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -22151,7 +22151,7 @@ AcDbText
  50
 90.0
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -22187,7 +22187,7 @@ AcDbText
   1
 PLAN
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -22223,7 +22223,7 @@ AcDbText
   1
 Detay 4×
   7
-ARCH
+ARIAL
  11
 1665.0
  21
@@ -22291,7 +22291,7 @@ AcDbText
   1
 A-02
   7
-ARCH
+ARIAL
  11
 2310.0
  21
@@ -22325,7 +22325,7 @@ AcDbText
   1
 METAL AYAK
   7
-ARCH
+ARIAL
  11
 2425.0
  21
@@ -22359,7 +22359,7 @@ AcDbText
   1
 Profil • 40×40×100
   7
-ARCH
+ARIAL
  11
 2310.0
  21
@@ -22605,7 +22605,7 @@ AcDbText
   1
 40
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -22763,7 +22763,7 @@ AcDbText
  50
 90.0
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -22799,7 +22799,7 @@ AcDbText
   1
 Detay 4×
   7
-ARCH
+ARIAL
  11
 3400.0
  21
@@ -22867,7 +22867,7 @@ AcDbText
   1
 A-03
   7
-ARCH
+ARIAL
  11
 4285.0
  21
@@ -22901,7 +22901,7 @@ AcDbText
   1
 ÇEKYAT MEKANİZMASI
   7
-ARCH
+ARIAL
  11
 4400.0
  21
@@ -22935,7 +22935,7 @@ AcDbText
   1
 Click-clack • çift
   7
-ARCH
+ARIAL
  11
 4285.0
  21
@@ -23161,7 +23161,7 @@ AcDbText
   1
 KAPALI
   7
-ARCH
+ARIAL
  11
 4825.0
  21
@@ -23195,7 +23195,7 @@ AcDbText
   1
 AÇIK
   7
-ARCH
+ARIAL
  11
 5475.0
  21
@@ -23263,7 +23263,7 @@ AcDbText
   1
 A-04
   7
-ARCH
+ARIAL
  11
 6260.0
  21
@@ -23297,7 +23297,7 @@ AcDbText
   1
 FERMUAR / ZIMBA
   7
-ARCH
+ARIAL
  11
 6375.0
  21
@@ -23331,7 +23331,7 @@ AcDbText
   1
 5 mm spiral / 8 mm
   7
-ARCH
+ARIAL
  11
 6260.0
  21
@@ -23853,7 +23853,7 @@ AcDbText
   1
 5 mm
   7
-ARCH
+ARIAL
  11
 7150.0
  21
@@ -23921,7 +23921,7 @@ AcDbText
   1
 MALZEME LİSTESİ
   7
-ARCH
+ARIAL
  11
 330.0
  21
@@ -23979,7 +23979,7 @@ AcDbText
   1
 KOD
   7
-ARCH
+ARIAL
  11
 330.0
  21
@@ -24013,7 +24013,7 @@ AcDbText
   1
 MALZEME
   7
-ARCH
+ARIAL
  11
 480.0
  21
@@ -24047,7 +24047,7 @@ AcDbText
   1
 TEKNİK ÖZELLİK
   7
-ARCH
+ARIAL
  11
 1450.0
  21
@@ -24081,7 +24081,7 @@ AcDbText
   1
 KULLANIM
   7
-ARCH
+ARIAL
  11
 3650.0
  21
@@ -24115,7 +24115,7 @@ AcDbText
   1
 M-01
   7
-ARCH
+ARIAL
  11
 330.0
  21
@@ -24149,7 +24149,7 @@ AcDbText
   1
 Kumaş
   7
-ARCH
+ARIAL
  11
 480.0
  21
@@ -24183,7 +24183,7 @@ AcDbText
   1
 Polyester %100, 320 g/m²
   7
-ARCH
+ARIAL
  11
 1450.0
  21
@@ -24217,7 +24217,7 @@ AcDbText
   1
 Döşeme / A
   7
-ARCH
+ARIAL
  11
 3650.0
  21
@@ -24275,7 +24275,7 @@ AcDbText
   1
 M-02
   7
-ARCH
+ARIAL
  11
 330.0
  21
@@ -24309,7 +24309,7 @@ AcDbText
   1
 Suni deri
   7
-ARCH
+ARIAL
  11
 480.0
  21
@@ -24343,7 +24343,7 @@ AcDbText
   1
 1,2 mm, PU kaplı
   7
-ARCH
+ARIAL
  11
 1450.0
  21
@@ -24377,7 +24377,7 @@ AcDbText
   1
 Döşeme / A
   7
-ARCH
+ARIAL
  11
 3650.0
  21
@@ -24435,7 +24435,7 @@ AcDbText
   1
 M-03
   7
-ARCH
+ARIAL
  11
 330.0
  21
@@ -24469,7 +24469,7 @@ AcDbText
   1
 Sünger 28D
   7
-ARCH
+ARIAL
  11
 480.0
  21
@@ -24503,7 +24503,7 @@ AcDbText
   1
 28 kg/m³, yumuşak
   7
-ARCH
+ARIAL
  11
 1450.0
  21
@@ -24537,7 +24537,7 @@ AcDbText
   1
 Sırt / B
   7
-ARCH
+ARIAL
  11
 3650.0
  21
@@ -24595,7 +24595,7 @@ AcDbText
   1
 M-04
   7
-ARCH
+ARIAL
  11
 330.0
  21
@@ -24629,7 +24629,7 @@ AcDbText
   1
 Sünger 35D
   7
-ARCH
+ARIAL
  11
 480.0
  21
@@ -24663,7 +24663,7 @@ AcDbText
   1
 35 kg/m³, oturma
   7
-ARCH
+ARIAL
  11
 1450.0
  21
@@ -24697,7 +24697,7 @@ AcDbText
   1
 Oturma / B
   7
-ARCH
+ARIAL
  11
 3650.0
  21
@@ -24755,7 +24755,7 @@ AcDbText
   1
 M-05
   7
-ARCH
+ARIAL
  11
 330.0
  21
@@ -24789,7 +24789,7 @@ AcDbText
   1
 Kayın kontrplak
   7
-ARCH
+ARIAL
  11
 480.0
  21
@@ -24823,7 +24823,7 @@ AcDbText
   1
 18 mm, su bazlı yapıştırıcı
   7
-ARCH
+ARIAL
  11
 1450.0
  21
@@ -24857,7 +24857,7 @@ AcDbText
   1
 İskelet / C
   7
-ARCH
+ARIAL
  11
 3650.0
  21
@@ -24915,7 +24915,7 @@ AcDbText
   1
 M-06
   7
-ARCH
+ARIAL
  11
 330.0
  21
@@ -24949,7 +24949,7 @@ AcDbText
   1
 MDF
   7
-ARCH
+ARIAL
  11
 480.0
  21
@@ -24983,7 +24983,7 @@ AcDbText
   1
 18 mm, E1
   7
-ARCH
+ARIAL
  11
 1450.0
  21
@@ -25017,7 +25017,7 @@ AcDbText
   1
 Kapak / C
   7
-ARCH
+ARIAL
  11
 3650.0
  21
@@ -25075,7 +25075,7 @@ AcDbText
   1
 M-07
   7
-ARCH
+ARIAL
  11
 330.0
  21
@@ -25109,7 +25109,7 @@ AcDbText
   1
 Metal
   7
-ARCH
+ARIAL
  11
 480.0
  21
@@ -25143,7 +25143,7 @@ AcDbText
   1
 2 mm sac / 30×30 profil
   7
-ARCH
+ARIAL
  11
 1450.0
  21
@@ -25177,7 +25177,7 @@ AcDbText
   1
 Mekanizma / D
   7
-ARCH
+ARIAL
  11
 3650.0
  21
@@ -25235,7 +25235,7 @@ AcDbText
   1
 M-08
   7
-ARCH
+ARIAL
  11
 330.0
  21
@@ -25269,7 +25269,7 @@ AcDbText
   1
 Nonwoven
   7
-ARCH
+ARIAL
  11
 480.0
  21
@@ -25303,7 +25303,7 @@ AcDbText
   1
 80 g/m² astar
   7
-ARCH
+ARIAL
  11
 1450.0
  21
@@ -25337,7 +25337,7 @@ AcDbText
   1
 Astar / F
   7
-ARCH
+ARIAL
  11
 3650.0
  21
@@ -25525,7 +25525,7 @@ AcDbText
   1
 0
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -25561,7 +25561,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -25597,7 +25597,7 @@ AcDbText
   1
 2 m
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -25745,7 +25745,7 @@ AcDbText
   1
 LOGO
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -25781,7 +25781,7 @@ AcDbText
   1
 PROJE OFİSİ
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -25817,7 +25817,7 @@ AcDbText
   1
 MİMARİ PROJE
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -25853,7 +25853,7 @@ AcDbText
   1
 MOBİLYA FABRİKASI
   7
-ARCH
+ARIAL
  11
 6770.0
  21
@@ -25887,7 +25887,7 @@ AcDbText
   1
 MALZEME / AKSESUAR KÜTÜPHANESİ
   7
-ARCH
+ARIAL
  11
 6770.0
  21
@@ -25921,7 +25921,7 @@ AcDbText
   1
 MALZEME ve AKSESUAR
   7
-ARCH
+ARIAL
  11
 6770.0
  21
@@ -25955,7 +25955,7 @@ AcDbText
   1
 PAFTA NO
   7
-ARCH
+ARIAL
  11
 7540.0
  21
@@ -25989,7 +25989,7 @@ AcDbText
   1
 M-02
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -26049,7 +26049,7 @@ AcDbText
   1
 ÖLÇEK
   7
-ARCH
+ARIAL
  11
 7540.0
  21
@@ -26083,7 +26083,7 @@ AcDbText
   1
 1/10
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -26143,7 +26143,7 @@ AcDbText
   1
 TARİH
   7
-ARCH
+ARIAL
  11
 7540.0
  21
@@ -26177,7 +26177,7 @@ AcDbText
   1
 10.12.2026
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -26237,7 +26237,7 @@ AcDbText
   1
 ÇİZEN
   7
-ARCH
+ARIAL
  11
 7540.0
  21
@@ -26271,7 +26271,7 @@ AcDbText
   1
 —
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -26331,7 +26331,7 @@ AcDbText
   1
 KONTROL
   7
-ARCH
+ARIAL
  11
 7540.0
  21
@@ -26365,7 +26365,7 @@ AcDbText
   1
 —
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -26425,7 +26425,7 @@ AcDbText
   1
 ÇİZİM NO
   7
-ARCH
+ARIAL
  11
 7540.0
  21
@@ -26459,7 +26459,7 @@ AcDbText
   1
 MOB-MAL-01
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -26519,7 +26519,7 @@ AcDbText
   1
 Ön üretim referansı — tedarikçi teyidi gerekir.
   7
-ARCH
+ARIAL
  11
 6760.0
  21
@@ -27633,7 +27633,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-10T10:55:43.275697+00:00
+1.4.2 @ 2026-12-10T22:56:31.504098+00:00
   0
 VISUALSTYLE
   5
@@ -34195,7 +34195,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-10T10:55:43.286980+00:00
+1.4.2 @ 2026-12-10T22:56:31.518059+00:00
   0
 ENDSEC
   0

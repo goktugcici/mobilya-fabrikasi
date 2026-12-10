@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461385.7308333335
+2461386.0809143516
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461385.7308333335
+2461386.0809143516
   9
 $TDUUPDATE
  40
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{E812CEA2-13EF-4631-BF28-7F9001862F81}
+{2CCF20C3-A326-4787-A897-E5633E56A9D9}
   9
 $VERSIONGUID
   2
-{8EF1B3A6-C02C-4853-AC81-8670378189BC}
+{3E034ECC-A563-4FB3-B2C5-1B562C9AF211}
   9
 $EXTNAMES
 290
@@ -1327,9 +1327,9 @@ ISM
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -1343,9 +1343,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -3521,7 +3521,7 @@ AcDbSymbolTableRecord
 100
 AcDbTextStyleTableRecord
   2
-ARCH
+ARIAL
  70
 0
  40
@@ -3535,7 +3535,7 @@ ARCH
  42
 2.5
   3
-Arial.ttf
+Arial
   4
 
   0
@@ -5806,6 +5806,8 @@ AcDbText
 55.0
   1
 MOBİLYA FABRİKASI
+  7
+ARIAL
  11
 200.0
  21
@@ -5838,6 +5840,8 @@ AcDbText
 26.0
   1
 YENİ ÜRÜN GAMI KATALOĞU  •  1/10  •  ÖN ÜRETİM PAFTASI
+  7
+ARIAL
  11
 200.0
  21
@@ -5896,6 +5900,8 @@ AcDbText
 17.0
   1
 Ölçüler mm; üretim öncesi teyide tabidir.
+  7
+ARIAL
  72
 2
  11
@@ -5964,6 +5970,8 @@ AcDbText
 34.0
   1
 B-01  •  BERJER
+  7
+ARIAL
  11
 225.0
  21
@@ -5996,6 +6004,8 @@ AcDbText
 21.0
   1
 850 × 850 × 850   |   Oturma 420   |   Kol 620   |   Ayak 100
+  7
+ARIAL
  11
 225.0
  21
@@ -6946,6 +6956,8 @@ AcDbText
 20.0
   1
 850
+  7
+ARIAL
  72
 1
  11
@@ -7102,6 +7114,8 @@ AcDbText
 850
  50
 90.0
+  7
+ARIAL
  72
 1
  11
@@ -7136,6 +7150,8 @@ AcDbText
 17.0
   1
 PLAN
+  7
+ARIAL
  72
 1
  11
@@ -7460,6 +7476,8 @@ AcDbText
 20.0
   1
 850
+  7
+ARIAL
  72
 1
  11
@@ -7494,6 +7512,8 @@ AcDbText
 17.0
   1
 ÖN
+  7
+ARIAL
  72
 1
  11
@@ -7810,6 +7830,8 @@ AcDbText
 20.0
   1
 850
+  7
+ARIAL
  72
 1
  11
@@ -7844,6 +7866,8 @@ AcDbText
 17.0
   1
 YAN
+  7
+ARIAL
  72
 1
  11
@@ -7912,6 +7936,8 @@ AcDbText
 34.0
   1
 P-01  •  PUF
+  7
+ARIAL
  11
 4225.0
  21
@@ -7944,6 +7970,8 @@ AcDbText
 21.0
   1
 600 × 600 × 420   |   Oturma 420   |   Ayak 100
+  7
+ARIAL
  11
 4225.0
  21
@@ -8816,6 +8844,8 @@ AcDbText
 20.0
   1
 600
+  7
+ARIAL
  72
 1
  11
@@ -8972,6 +9002,8 @@ AcDbText
 600
  50
 90.0
+  7
+ARIAL
  72
 1
  11
@@ -9006,6 +9038,8 @@ AcDbText
 17.0
   1
 PLAN
+  7
+ARIAL
  72
 1
  11
@@ -9314,6 +9348,8 @@ AcDbText
 20.0
   1
 600
+  7
+ARIAL
  72
 1
  11
@@ -9348,6 +9384,8 @@ AcDbText
 17.0
   1
 ÖN
+  7
+ARIAL
  72
 1
  11
@@ -9630,6 +9668,8 @@ AcDbText
 20.0
   1
 600
+  7
+ARIAL
  72
 1
  11
@@ -9664,6 +9704,8 @@ AcDbText
 17.0
   1
 YAN
+  7
+ARIAL
  72
 1
  11
@@ -9732,6 +9774,8 @@ AcDbText
 34.0
   1
 L-01  •  L KÖŞE KOLTUK
+  7
+ARIAL
  11
 225.0
  21
@@ -9764,6 +9808,8 @@ AcDbText
 21.0
   1
 2800 × 2000 × 850   |   Oturma 420   |   Kol 620   |   Ayak 100
+  7
+ARIAL
  11
 225.0
  21
@@ -10926,6 +10972,8 @@ AcDbText
 20.0
   1
 2800
+  7
+ARIAL
  72
 1
  11
@@ -11082,6 +11130,8 @@ AcDbText
 2000
  50
 90.0
+  7
+ARIAL
  72
 1
  11
@@ -11238,6 +11288,8 @@ AcDbText
 1050
  50
 90.0
+  7
+ARIAL
  72
 1
  11
@@ -11272,6 +11324,8 @@ AcDbText
 17.0
   1
 PLAN
+  7
+ARIAL
  72
 1
  11
@@ -11674,6 +11728,8 @@ AcDbText
 20.0
   1
 2800
+  7
+ARIAL
  72
 1
  11
@@ -11708,6 +11764,8 @@ AcDbText
 17.0
   1
 ÖN
+  7
+ARIAL
  72
 1
  11
@@ -12076,6 +12134,8 @@ AcDbText
 20.0
   1
 2000
+  7
+ARIAL
  72
 1
  11
@@ -12110,6 +12170,8 @@ AcDbText
 17.0
   1
 YAN
+  7
+ARIAL
  72
 1
  11
@@ -12178,6 +12240,8 @@ AcDbText
 26.0
   1
 MODEL VERİLERİ
+  7
+ARIAL
  11
 6325.0
  21
@@ -12210,6 +12274,8 @@ AcDbText
 19.0
   1
 Kod
+  7
+ARIAL
  72
 1
  11
@@ -12244,6 +12310,8 @@ AcDbText
 19.0
   1
 Ad
+  7
+ARIAL
  72
 1
  11
@@ -12278,6 +12346,8 @@ AcDbText
 19.0
   1
 G×D×Y
+  7
+ARIAL
  72
 1
  11
@@ -12312,6 +12382,8 @@ AcDbText
 19.0
   1
 Oturma
+  7
+ARIAL
  72
 1
  11
@@ -12346,6 +12418,8 @@ AcDbText
 19.0
   1
 Yastık
+  7
+ARIAL
  72
 1
  11
@@ -12380,6 +12454,8 @@ AcDbText
 19.0
   1
 Ayak
+  7
+ARIAL
  72
 1
  11
@@ -12440,6 +12516,8 @@ AcDbText
 17.0
   1
 B-01
+  7
+ARIAL
  72
 1
  11
@@ -12474,6 +12552,8 @@ AcDbText
 17.0
   1
 Berjer
+  7
+ARIAL
  72
 1
  11
@@ -12508,6 +12588,8 @@ AcDbText
 17.0
   1
 850×850×850
+  7
+ARIAL
  72
 1
  11
@@ -12542,6 +12624,8 @@ AcDbText
 17.0
   1
 420
+  7
+ARIAL
  72
 1
  11
@@ -12576,6 +12660,8 @@ AcDbText
 17.0
   1
 1+1
+  7
+ARIAL
  72
 1
  11
@@ -12610,6 +12696,8 @@ AcDbText
 17.0
   1
 4
+  7
+ARIAL
  72
 1
  11
@@ -12670,6 +12758,8 @@ AcDbText
 17.0
   1
 P-01
+  7
+ARIAL
  72
 1
  11
@@ -12704,6 +12794,8 @@ AcDbText
 17.0
   1
 Puf
+  7
+ARIAL
  72
 1
  11
@@ -12738,6 +12830,8 @@ AcDbText
 17.0
   1
 600×600×420
+  7
+ARIAL
  72
 1
  11
@@ -12772,6 +12866,8 @@ AcDbText
 17.0
   1
 420
+  7
+ARIAL
  72
 1
  11
@@ -12806,6 +12902,8 @@ AcDbText
 17.0
   1
 1
+  7
+ARIAL
  72
 1
  11
@@ -12840,6 +12938,8 @@ AcDbText
 17.0
   1
 4
+  7
+ARIAL
  72
 1
  11
@@ -12900,6 +13000,8 @@ AcDbText
 17.0
   1
 L-01
+  7
+ARIAL
  72
 1
  11
@@ -12934,6 +13036,8 @@ AcDbText
 17.0
   1
 L köşe
+  7
+ARIAL
  72
 1
  11
@@ -12968,6 +13072,8 @@ AcDbText
 17.0
   1
 2800×2000×850
+  7
+ARIAL
  72
 1
  11
@@ -13002,6 +13108,8 @@ AcDbText
 17.0
   1
 420
+  7
+ARIAL
  72
 1
  11
@@ -13036,6 +13144,8 @@ AcDbText
 17.0
   1
 3+3+1
+  7
+ARIAL
  72
 1
  11
@@ -13070,6 +13180,8 @@ AcDbText
 17.0
   1
 6
+  7
+ARIAL
  72
 1
  11
@@ -13130,6 +13242,8 @@ AcDbText
 16.0
   1
 • 1/10 ön üretim paftası; kesin ölçü ve malzeme teyide tabidir.
+  7
+ARIAL
  11
 6340.0
  21
@@ -13162,6 +13276,8 @@ AcDbText
 16.0
   1
 • L-01 ana taban ve sırt paneli 2 parça üretilir.
+  7
+ARIAL
  11
 6340.0
  21
@@ -13194,6 +13310,8 @@ AcDbText
 16.0
   1
 • Kumaş/sünger metrajı ve maliyet üretim paketinde.
+  7
+ARIAL
  11
 6340.0
  21
@@ -13226,6 +13344,8 @@ AcDbText
 16.0
   1
 • B-01: 1 oturma + 1 sırt yastığı; P-01: 1 oturma.
+  7
+ARIAL
  11
 6340.0
  21
@@ -13388,6 +13508,8 @@ AcDbText
 49.5
   1
 0
+  7
+ARIAL
  72
 1
  11
@@ -13422,6 +13544,8 @@ AcDbText
 49.5
   1
 1
+  7
+ARIAL
  72
 1
  11
@@ -13456,6 +13580,8 @@ AcDbText
 49.5
   1
 2 m
+  7
+ARIAL
  72
 1
  11
@@ -13602,6 +13728,8 @@ AcDbText
 28.0
   1
 LOGO
+  7
+ARIAL
  72
 1
  11
@@ -13636,6 +13764,8 @@ AcDbText
 22.0
   1
 PROJE OFİSİ
+  7
+ARIAL
  72
 1
  11
@@ -13670,6 +13800,8 @@ AcDbText
 19.0
   1
 MİMARİ PROJE
+  7
+ARIAL
  72
 1
  11
@@ -13704,6 +13836,8 @@ AcDbText
 42.0
   1
 MOBİLYA FABRİKASI
+  7
+ARIAL
  11
 6770.0
  21
@@ -13736,6 +13870,8 @@ AcDbText
 21.0
   1
 BERJER / PUF / L KÖŞE KOLTUK
+  7
+ARIAL
  11
 6770.0
  21
@@ -13768,6 +13904,8 @@ AcDbText
 34.0
   1
 YENİ ÜRÜN GAMI KATALOĞU
+  7
+ARIAL
  11
 6770.0
  21
@@ -13800,6 +13938,8 @@ AcDbText
 18.0
   1
 PAFTA NO
+  7
+ARIAL
  11
 7540.0
  21
@@ -13832,6 +13972,8 @@ AcDbText
 20.0
   1
 M-02
+  7
+ARIAL
  72
 2
  11
@@ -13890,6 +14032,8 @@ AcDbText
 18.0
   1
 ÖLÇEK
+  7
+ARIAL
  11
 7540.0
  21
@@ -13922,6 +14066,8 @@ AcDbText
 20.0
   1
 1/10
+  7
+ARIAL
  72
 2
  11
@@ -13980,6 +14126,8 @@ AcDbText
 18.0
   1
 TARİH
+  7
+ARIAL
  11
 7540.0
  21
@@ -14012,6 +14160,8 @@ AcDbText
 20.0
   1
 10.12.2026
+  7
+ARIAL
  72
 2
  11
@@ -14070,6 +14220,8 @@ AcDbText
 18.0
   1
 ÇİZEN
+  7
+ARIAL
  11
 7540.0
  21
@@ -14102,6 +14254,8 @@ AcDbText
 20.0
   1
 —
+  7
+ARIAL
  72
 2
  11
@@ -14160,6 +14314,8 @@ AcDbText
 18.0
   1
 KONTROL
+  7
+ARIAL
  11
 7540.0
  21
@@ -14192,6 +14348,8 @@ AcDbText
 20.0
   1
 —
+  7
+ARIAL
  72
 2
  11
@@ -14250,6 +14408,8 @@ AcDbText
 18.0
   1
 ÇİZİM NO
+  7
+ARIAL
  11
 7540.0
  21
@@ -14282,6 +14442,8 @@ AcDbText
 20.0
   1
 MOB-KAT-02
+  7
+ARIAL
  72
 2
  11
@@ -14340,6 +14502,8 @@ AcDbText
 17.0
   1
 Ön üretim şablonu — ölçü ve malzeme teyide tabidir.
+  7
+ARIAL
  11
 6760.0
  21
@@ -15453,7 +15617,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-10T14:32:24.706860+00:00
+1.4.2 @ 2026-12-10T22:56:31.969128+00:00
   0
 VISUALSTYLE
   5
@@ -22015,7 +22179,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-10T14:32:24.713461+00:00
+1.4.2 @ 2026-12-10T22:56:31.975076+00:00
   0
 ENDSEC
   0

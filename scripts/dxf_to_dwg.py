@@ -15,6 +15,8 @@ SHEETS = [
     ("01_koltuk_katalogu.dxf", "01_koltuk_katalogu.dwg", 10),
     ("02_malzeme_aksesuar.dxf", "02_malzeme_aksesuar.dwg", 10),
     ("04_parca_bom.dxf", "04_parca_bom.dwg", 10),
+    ("05_cek_yat_mekanizmasi.dxf", "05_cek_yat_mekanizmasi.dwg", 10),
+    ("09_yeni_modeller_katalog.dxf", "09_yeni_modeller_katalog.dwg", 10),
 ]
 
 

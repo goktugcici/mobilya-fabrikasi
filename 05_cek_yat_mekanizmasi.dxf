@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461385.629375
+2461386.0809143516
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461385.629375
+2461386.0809143516
   9
 $TDUUPDATE
  40
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{0A08582B-9024-4269-BBB0-4B735FF6E842}
+{097FCB70-DD66-4714-B5FB-104D687CA3AF}
   9
 $VERSIONGUID
   2
-{69A079B4-24F8-4C6B-A1B7-F7358E66FB0D}
+{512C235C-1A08-430F-9937-697F88C6DC68}
   9
 $EXTNAMES
 290
@@ -1327,9 +1327,9 @@ ISM
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1343,9 +1343,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -3521,7 +3521,7 @@ AcDbSymbolTableRecord
 100
 AcDbTextStyleTableRecord
   2
-ARCH
+ARIAL
  70
 0
  40
@@ -3535,7 +3535,7 @@ ARCH
  42
 2.5
   3
-Arial.ttf
+Arial
   4
 
   0
@@ -5807,7 +5807,7 @@ AcDbText
   1
 Ç-01  •  ÇEKYAT MEKANİZMASI
   7
-ARCH
+ARIAL
  11
 200.0
  21
@@ -5841,7 +5841,7 @@ AcDbText
   1
 CLICK-CLACK  •  KAPALI / AÇIK KİNEMATİK ŞEMA  •  1/5
   7
-ARCH
+ARIAL
  11
 200.0
  21
@@ -6369,7 +6369,7 @@ AcDbText
   1
 KAPALI  •  OTURMA
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -6525,7 +6525,7 @@ AcDbText
   1
 950
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -6683,7 +6683,7 @@ AcDbText
  50
 90.0
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -7321,7 +7321,7 @@ AcDbText
   1
 HAREKET YÖNÜ
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -7357,7 +7357,7 @@ AcDbText
   1
 AÇIK  •  YATAK
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -7513,7 +7513,7 @@ AcDbText
   1
 1500
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -7671,7 +7671,7 @@ AcDbText
  50
 90.0
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -7707,7 +7707,7 @@ AcDbText
   1
 Sırt, arka pivot etrafında 90° döner; oturma yatağı öne kayar.
   7
-ARCH
+ARIAL
  11
 3000.0
  21
@@ -7741,7 +7741,7 @@ AcDbText
   1
 Şematik mekanizmadır; gerçek link boyları ve yay/stoper tedarikçi geometrisine göre güncellenmelidir.
   7
-ARCH
+ARIAL
  11
 3000.0
  21
@@ -7809,7 +7809,7 @@ AcDbText
   1
 MEKANİZMA PARÇALARI (1 ÇİFT)
   7
-ARCH
+ARIAL
  11
 325.0
  21
@@ -7867,7 +7867,7 @@ AcDbText
   1
 NO
   7
-ARCH
+ARIAL
  11
 325.0
  21
@@ -7901,7 +7901,7 @@ AcDbText
   1
 PARÇA
   7
-ARCH
+ARIAL
  11
 420.0
  21
@@ -7935,7 +7935,7 @@ AcDbText
   1
 MALZEME
   7
-ARCH
+ARIAL
  11
 1250.0
  21
@@ -7969,7 +7969,7 @@ AcDbText
   1
 ADET
   7
-ARCH
+ARIAL
  11
 2400.0
  21
@@ -8003,7 +8003,7 @@ AcDbText
   1
 1
   7
-ARCH
+ARIAL
  11
 325.0
  21
@@ -8037,7 +8037,7 @@ AcDbText
   1
 Taban rayı
   7
-ARCH
+ARIAL
  11
 420.0
  21
@@ -8071,7 +8071,7 @@ AcDbText
   1
 40×40×2 profil
   7
-ARCH
+ARIAL
  11
 1250.0
  21
@@ -8105,7 +8105,7 @@ AcDbText
   1
 2
   7
-ARCH
+ARIAL
  11
 2400.0
  21
@@ -8163,7 +8163,7 @@ AcDbText
   1
 2
   7
-ARCH
+ARIAL
  11
 325.0
  21
@@ -8197,7 +8197,7 @@ AcDbText
   1
 Oturma çerçevesi
   7
-ARCH
+ARIAL
  11
 420.0
  21
@@ -8231,7 +8231,7 @@ AcDbText
   1
 30×30×2 profil
   7
-ARCH
+ARIAL
  11
 1250.0
  21
@@ -8265,7 +8265,7 @@ AcDbText
   1
 2
   7
-ARCH
+ARIAL
  11
 2400.0
  21
@@ -8323,7 +8323,7 @@ AcDbText
   1
 3
   7
-ARCH
+ARIAL
  11
 325.0
  21
@@ -8357,7 +8357,7 @@ AcDbText
   1
 Sırt çerçevesi
   7
-ARCH
+ARIAL
  11
 420.0
  21
@@ -8391,7 +8391,7 @@ AcDbText
   1
 30×30×2 profil
   7
-ARCH
+ARIAL
  11
 1250.0
  21
@@ -8425,7 +8425,7 @@ AcDbText
   1
 2
   7
-ARCH
+ARIAL
  11
 2400.0
  21
@@ -8483,7 +8483,7 @@ AcDbText
   1
 4
   7
-ARCH
+ARIAL
  11
 325.0
  21
@@ -8517,7 +8517,7 @@ AcDbText
   1
 Yan link
   7
-ARCH
+ARIAL
  11
 420.0
  21
@@ -8551,7 +8551,7 @@ AcDbText
   1
 6 mm sac
   7
-ARCH
+ARIAL
  11
 1250.0
  21
@@ -8585,7 +8585,7 @@ AcDbText
   1
 4
   7
-ARCH
+ARIAL
  11
 2400.0
  21
@@ -8643,7 +8643,7 @@ AcDbText
   1
 5
   7
-ARCH
+ARIAL
  11
 325.0
  21
@@ -8677,7 +8677,7 @@ AcDbText
   1
 Pivot pimi
   7
-ARCH
+ARIAL
  11
 420.0
  21
@@ -8711,7 +8711,7 @@ AcDbText
   1
 Ø12 paslanmaz
   7
-ARCH
+ARIAL
  11
 1250.0
  21
@@ -8745,7 +8745,7 @@ AcDbText
   1
 8
   7
-ARCH
+ARIAL
  11
 2400.0
  21
@@ -8803,7 +8803,7 @@ AcDbText
   1
 6
   7
-ARCH
+ARIAL
  11
 325.0
  21
@@ -8837,7 +8837,7 @@ AcDbText
   1
 Stoper / yay
   7
-ARCH
+ARIAL
  11
 420.0
  21
@@ -8871,7 +8871,7 @@ AcDbText
   1
 Yay çeliği
   7
-ARCH
+ARIAL
  11
 1250.0
  21
@@ -8905,7 +8905,7 @@ AcDbText
   1
 2
   7
-ARCH
+ARIAL
  11
 2400.0
  21
@@ -8963,7 +8963,7 @@ AcDbText
   1
 Kapalı derinlik 950  •  Açık derinlik 1500  •  Oturma 420  •  Sırt 850
   7
-ARCH
+ARIAL
  11
 3000.0
  21
@@ -8997,7 +8997,7 @@ AcDbText
   1
 Pivotlar Ø12; tüm çelik parçalar 2 mm sac/profil.
   7
-ARCH
+ARIAL
  11
 3000.0
  21
@@ -9143,7 +9143,7 @@ AcDbText
   1
 LOGO
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -9179,7 +9179,7 @@ AcDbText
   1
 PROJE OFİSİ
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -9215,7 +9215,7 @@ AcDbText
   1
 MİMARİ PROJE
   7
-ARCH
+ARIAL
  72
 1
  11
@@ -9251,7 +9251,7 @@ AcDbText
   1
 MOBİLYA FABRİKASI
   7
-ARCH
+ARIAL
  11
 3375.0
  21
@@ -9285,7 +9285,7 @@ AcDbText
   1
 Ç-01 ÇEKYAT MEKANİZMASI
   7
-ARCH
+ARIAL
  11
 3375.0
  21
@@ -9319,7 +9319,7 @@ AcDbText
   1
 KİNEMATİK MEKANİZMA
   7
-ARCH
+ARIAL
  11
 3375.0
  21
@@ -9353,7 +9353,7 @@ AcDbText
   1
 PAFTA NO
   7
-ARCH
+ARIAL
  11
 3760.0
  21
@@ -9387,7 +9387,7 @@ AcDbText
   1
 M-04
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -9447,7 +9447,7 @@ AcDbText
   1
 ÖLÇEK
   7
-ARCH
+ARIAL
  11
 3760.0
  21
@@ -9481,7 +9481,7 @@ AcDbText
   1
 1/5
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -9541,7 +9541,7 @@ AcDbText
   1
 TARİH
   7
-ARCH
+ARIAL
  11
 3760.0
  21
@@ -9575,7 +9575,7 @@ AcDbText
   1
 10.12.2026
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -9635,7 +9635,7 @@ AcDbText
   1
 ÇİZEN
   7
-ARCH
+ARIAL
  11
 3760.0
  21
@@ -9669,7 +9669,7 @@ AcDbText
   1
 —
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -9729,7 +9729,7 @@ AcDbText
   1
 KONTROL
   7
-ARCH
+ARIAL
  11
 3760.0
  21
@@ -9763,7 +9763,7 @@ AcDbText
   1
 —
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -9823,7 +9823,7 @@ AcDbText
   1
 ÇİZİM NO
   7
-ARCH
+ARIAL
  11
 3760.0
  21
@@ -9857,7 +9857,7 @@ AcDbText
   1
 MOB-C01-MEK
   7
-ARCH
+ARIAL
  72
 2
  11
@@ -9917,7 +9917,7 @@ AcDbText
   1
 Şematik ön üretim — gerçek mekanizma geometrisi teyide tabidir.
   7
-ARCH
+ARIAL
  11
 3370.0
  21
@@ -11031,7 +11031,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-10T12:06:18.022680+00:00
+1.4.2 @ 2026-12-10T22:56:31.823279+00:00
   0
 VISUALSTYLE
   5
@@ -17593,7 +17593,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-10T12:06:18.027511+00:00
+1.4.2 @ 2026-12-10T22:56:31.829399+00:00
   0
 ENDSEC
   0
