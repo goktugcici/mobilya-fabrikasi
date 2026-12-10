@@ -4,3 +4,5 @@
 *.dwl2
 __pycache__/
 *.pyc
+acad.err
+*.log
