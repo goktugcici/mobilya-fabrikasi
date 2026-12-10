@@ -1,0 +1,50 @@
+﻿Model;Kod;Parça;Ölçü;Malzeme;Adet;Birim
+K-01;K-01-01;Taban karkası;2200 × 900 × 170;Kayın kontrplak 18 mm;1;adet
+K-01;K-01-02;Sırt paneli;2200 × 200 × 580;Kontrplak 18 mm + döşeme;1;adet
+K-01;K-01-03;Kol gövdesi;180 × 900 × 350;Kontrplak + sünger + kumaş;2;adet
+K-01;K-01-04;Oturma süngeri;613 × 660 × 150;35D sünger + kumaş;3;adet
+K-01;K-01-05;Sırt yastığı;613 × 160 × 330;28D sünger + kumaş;3;adet
+K-01;K-01-06;Ayak;80 × 80 × 100;Masif ahşap;4;adet
+K-01;K-01-07;Sarf;Kuşak / astar / fermuar;Nonwoven, lastik, fermuar;1;set
+Ç-01;Ç-01-01;Taban karkası;2000 × 950 × 170;Kayın kontrplak 18 mm;1;adet
+Ç-01;Ç-01-02;Sırt paneli;2000 × 210 × 580;Kontrplak 18 mm + döşeme;1;adet
+Ç-01;Ç-01-03;Kol gövdesi;175 × 950 × 350;Kontrplak + sünger + kumaş;2;adet
+Ç-01;Ç-01-04;Oturma süngeri;825 × 700 × 150;35D sünger + kumaş;2;adet
+Ç-01;Ç-01-05;Sırt yastığı;825 × 160 × 330;28D sünger + kumaş;2;adet
+Ç-01;Ç-01-06;Ayak;80 × 80 × 100;Masif ahşap;4;adet
+Ç-01;Ç-01-07;Çekyat mekanizması;Click-clack;Çelik / yay;1;takım
+Ç-01;Ç-01-08;Sarf;Kuşak / astar / fermuar;Nonwoven, lastik, fermuar;1;set
+T-01;T-01-01;Taban karkası;900 × 850 × 170;Kayın kontrplak 18 mm;1;adet
+T-01;T-01-02;Sırt paneli;900 × 200 × 580;Kontrplak 18 mm + döşeme;1;adet
+T-01;T-01-03;Kol gövdesi;160 × 850 × 350;Kontrplak + sünger + kumaş;2;adet
+T-01;T-01-04;Oturma süngeri;580 × 610 × 150;35D sünger + kumaş;1;adet
+T-01;T-01-05;Sırt yastığı;580 × 160 × 330;28D sünger + kumaş;1;adet
+T-01;T-01-06;Ayak;80 × 80 × 100;Masif ahşap;4;adet
+T-01;T-01-07;Sarf;Kuşak / astar / fermuar;Nonwoven, lastik, fermuar;1;set
+U-01;U-01-01;Taban karkası;2600 × 950 × 170;Kayın kontrplak 18 mm;1;adet
+U-01;U-01-02;Sırt paneli;2600 × 210 × 580;Kontrplak 18 mm + döşeme;1;adet
+U-01;U-01-03;Kol gövdesi;190 × 950 × 350;Kontrplak + sünger + kumaş;2;adet
+U-01;U-01-04;Oturma süngeri;740 × 700 × 150;35D sünger + kumaş;3;adet
+U-01;U-01-05;Sırt yastığı;740 × 160 × 330;28D sünger + kumaş;3;adet
+U-01;U-01-06;Ayak;80 × 80 × 100;Masif ahşap;4;adet
+U-01;U-01-07;Sarf;Kuşak / astar / fermuar;Nonwoven, lastik, fermuar;1;set
+B-01;B-01-01;Taban karkası;850 × 850 × 170;Kayın kontrplak 18 mm;1;adet
+B-01;B-01-02;Sırt paneli;850 × 200 × 580;Kontrplak 18 mm + döşeme;1;adet
+B-01;B-01-03;Kol gövdesi;160 × 850 × 350;Kontrplak + sünger + kumaş;2;adet
+B-01;B-01-04;Oturma süngeri;530 × 610 × 150;35D sünger + kumaş;1;adet
+B-01;B-01-05;Sırt yastığı;530 × 160 × 330;28D sünger + kumaş;1;adet
+B-01;B-01-06;Ayak;80 × 80 × 100;Masif ahşap;4;adet
+B-01;B-01-07;Sarf;Kuşak / astar / fermuar;Nonwoven, lastik, fermuar;1;set
+P-01;P-01-01;Taban karkası;600 × 600 × 170;Kayın kontrplak 18 mm;1;adet
+P-01;P-01-02;Oturma süngeri;580 × 580 × 150;35D sünger + kumaş;1;adet
+P-01;P-01-03;Ayak;80 × 80 × 100;Masif ahşap;4;adet
+P-01;P-01-04;Sarf;Kuşak / astar / fermuar;Nonwoven, lastik, fermuar;1;set
+L-01;L-01-01;Ana taban karkası;2800 × 950 × 170;Kayın kontrplak 18 mm;1;adet
+L-01;L-01-02;Şezlong taban karkası;950 × 1050 × 170;Kayın kontrplak 18 mm;1;adet
+L-01;L-01-03;Sırt paneli;2800 × 200 × 580;Kontrplak 18 mm + döşeme;1;adet
+L-01;L-01-04;Sol kol gövdesi;180 × 950 × 350;Kontrplak + sünger + kumaş;1;adet
+L-01;L-01-05;Oturma süngeri;873 × 710 × 150;35D sünger + kumaş;3;adet
+L-01;L-01-06;Şezlong süngeri;930 × 1030 × 150;35D sünger + kumaş;1;adet
+L-01;L-01-07;Sırt yastığı;873 × 160 × 330;28D sünger + kumaş;3;adet
+L-01;L-01-08;Ayak;80 × 80 × 100;Masif ahşap;6;adet
+L-01;L-01-09;Sarf;Kuşak / astar / fermuar;Nonwoven, lastik, fermuar;1;set

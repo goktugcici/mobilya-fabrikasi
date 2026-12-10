@@ -1,0 +1,69 @@
+﻿Levha;Model;Parça;X;Y;En;Boy;Döndü
+1;U-01;Taban kontrplak;15.0;15.0;950;2600;E
+1;U-01;Sırt kontrplak;969.0;15.0;580.0;2600;E
+1;U-01;Kuşak yatağı;1553.0;15.0;80;2600;E
+1;U-01;Kuşak yatağı;1637.0;15.0;80;2600;E
+1;K-01;Kuşak yatağı;1721.0;15.0;80;2200;E
+1;K-01;Kuşak yatağı;1805.0;15.0;80;2200;E
+1;Ç-01;Kuşak yatağı;15.0;2619.0;2000;80;H
+1;L-01;Kuşak ana;1889.0;15.0;80;1400;E
+1;L-01;Kuşak ana;1973.0;15.0;80;1400;E
+1;U-01;Kol ön/arka profili;1889.0;1419.0;190;350.0;H
+1;U-01;Kol ön/arka profili;1889.0;1773.0;190;350.0;H
+1;U-01;Kol ön/arka profili;1889.0;2127.0;190;350.0;H
+1;T-01;Kol ön/arka profili;1721.0;2219.0;160;350.0;H
+2;K-01;Taban kontrplak;15.0;15.0;900;2200;E
+2;K-01;Sırt kontrplak;919.0;15.0;580.0;2200;E
+2;Ç-01;Kuşak yatağı;15.0;2219.0;2000;80;H
+2;Ç-01;Kol yan profili;15.0;2303.0;950;350.0;H
+2;Ç-01;Kol yan profili;969.0;2303.0;950;350.0;H
+2;L-01;Kol yan profili;1503.0;15.0;350.0;950;E
+2;K-01;Kol yan profili;1503.0;969.0;350.0;900;E
+2;P-01;Kuşak yatağı;15.0;2657.0;600;80;H
+2;L-01;Kol ön/arka profili;1857.0;15.0;180;350.0;H
+2;Ç-01;Kol ön/arka profili;1857.0;369.0;175;350.0;H
+2;Ç-01;Kol ön/arka profili;1857.0;723.0;175;350.0;H
+2;Ç-01;Kol ön/arka profili;1857.0;1077.0;175;350.0;H
+2;Ç-01;Kol ön/arka profili;1857.0;1431.0;175;350.0;H
+2;B-01;Kol ön/arka profili;1857.0;1785.0;160;350.0;H
+2;B-01;Kol ön/arka profili;1503.0;1873.0;350.0;160;E
+2;B-01;Kol ön/arka profili;1503.0;2037.0;350.0;160;E
+3;Ç-01;Taban kontrplak;15.0;15.0;2000;950;H
+3;Ç-01;Sırt kontrplak;15.0;969.0;2000;580.0;H
+3;L-01;Ana taban (2 parça);15.0;1553.0;1400;950;H
+3;L-01;Kuşak ana;15.0;2507.0;1400;80;H
+3;L-01;Kuşak ana;15.0;2591.0;1400;80;H
+3;T-01;Sırt kontrplak;1419.0;1553.0;580.0;900;E
+3;T-01;Kuşak yatağı;15.0;2675.0;900;80;H
+3;T-01;Kuşak yatağı;919.0;2675.0;900;80;H
+3;K-01;Kol ön/arka profili;1419.0;2457.0;350.0;180;E
+4;L-01;Ana taban (2 parça);15.0;15.0;1400;950;H
+4;L-01;Sırt kontrplak (2 parça);1419.0;15.0;580.0;1400;E
+4;L-01;Sırt kontrplak (2 parça);15.0;969.0;1400;580.0;H
+4;L-01;Şezlong taban;15.0;1553.0;950;1050;H
+4;L-01;Şezlong yan profili;969.0;1553.0;1050;350.0;H
+4;U-01;Kol yan profili;969.0;1907.0;950;350.0;H
+4;U-01;Kol yan profili;969.0;2261.0;950;350.0;H
+4;L-01;Kuşak şezlong;15.0;2607.0;950;80;H
+4;L-01;Kuşak şezlong;15.0;2691.0;950;80;H
+4;T-01;Kol ön/arka profili;969.0;2615.0;350.0;160;E
+4;T-01;Kol ön/arka profili;1323.0;2615.0;350.0;160;E
+4;T-01;Kol ön/arka profili;1677.0;2615.0;350.0;160;E
+5;T-01;Taban kontrplak;15.0;15.0;900;850;H
+5;K-01;Kol yan profili;919.0;15.0;900;350.0;H
+5;B-01;Taban kontrplak;919.0;369.0;850;850;H
+5;B-01;Sırt kontrplak;15.0;869.0;850;580.0;H
+5;T-01;Kol yan profili;869.0;1223.0;850;350.0;H
+5;T-01;Kol yan profili;15.0;1453.0;850;350.0;H
+5;B-01;Kol yan profili;1723.0;1223.0;350.0;850;E
+5;B-01;Kol yan profili;869.0;1577.0;850;350.0;H
+5;B-01;Kuşak yatağı;1773.0;369.0;80;850;E
+5;B-01;Kuşak yatağı;15.0;1807.0;850;80;H
+5;P-01;Taban kontrplak;15.0;2077.0;600;600;H
+5;P-01;Kuşak yatağı;15.0;2681.0;600;80;H
+5;U-01;Kol ön/arka profili;1823.0;15.0;190;350.0;H
+5;K-01;Kol ön/arka profili;15.0;1891.0;350.0;180;E
+5;K-01;Kol ön/arka profili;369.0;1891.0;350.0;180;E
+5;K-01;Kol ön/arka profili;1857.0;369.0;180;350.0;H
+5;L-01;Kol ön/arka profili;1857.0;723.0;180;350.0;H
+5;B-01;Kol ön/arka profili;619.0;2077.0;160;350.0;H
