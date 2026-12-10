@@ -68,6 +68,12 @@ python3 scripts/build_teklif.py              # fiyat teklifi
 
 `dxf_to_dwg.py` AcCoreConsole ile DWG üretir; `INSUNITS=4 (mm)`, `MEASUREMENT=1`, `LTSCALE=10` ayarlarını yapar.
 
+## GitHub yedekleme ve doğrulama
+
+- `scripts/backup_to_github.sh ["mesaj"]` — değişiklikleri commit'leyip `origin/main`e gönderir; değişiklik yoksa atlar.
+- `.github/workflows/validate.yml` — her push/PR'da `scripts/validate_repo.py` çalışır: DXF'ler ezdxf ile açılır, DWG varlık/boyut ve zorunlu çıktılar kontrol edilir.
+- Yerel doğrulama: `python3 scripts/validate_repo.py`.
+
 ## 3D model, parça kırılımı ve CNC
 
 - `03_koltuk_3d.dwg`: 22 adet 3DSOLID. Katmanlar:
