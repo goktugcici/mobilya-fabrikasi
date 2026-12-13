@@ -6,3 +6,4 @@ __pycache__/
 *.pyc
 acad.err
 *.log
+reference/
